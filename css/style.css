@@ -1,0 +1,18 @@
+body {
+    margin: 0, auto;
+    padding: 0;
+}
+
+#screenshot-preview {
+    max-width: 800px;
+}
+
+#capture-section {
+   max-width: 2000px;
+   min-width: 2000px;
+}
+
+#button-container {
+    
+}
+
