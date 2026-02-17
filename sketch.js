@@ -4,7 +4,7 @@ var g;
 var b;
 var a;
 
-// cirlce
+// 1 cirlce
 function sketch1(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -24,7 +24,7 @@ function sketch1(p) {
 
 new p5(sketch1);
 
-// square
+// 2 square
 function sketch2(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -46,7 +46,7 @@ function sketch2(p) {
 new p5(sketch2);
 
 
-// triangle
+// 3 triangle
 function sketch3(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -64,7 +64,7 @@ function sketch3(p) {
 
 new p5(sketch3);
 
-// line
+// 4 line
 function sketch4(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -82,14 +82,14 @@ function sketch4(p) {
 
 new p5(sketch4);
 
-// square
+// 5 square
 function sketch2(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
     p.rectMode(p.CENTER);
     p.angleMode(p.DEGREES);
     p.background(255);
-    p.fill(250, 128, 114, 150);
+    p.fill(102, 204, 0, 100);
   };
 
   p.draw = function () {
@@ -103,7 +103,7 @@ function sketch2(p) {
 
 new p5(sketch2);
 
-// circle
+// 6 circle
 function sketch1(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -123,7 +123,7 @@ function sketch1(p) {
 
 new p5(sketch1);
 
-// line
+// 7 line
 function sketch4(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -141,7 +141,7 @@ function sketch4(p) {
 
 new p5(sketch4);
 
-// triangle
+// 8 triangle
 function sketch3(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -159,7 +159,7 @@ function sketch3(p) {
 
 new p5(sketch3);
 
-// triangle
+// 9 triangle
 function sketch3(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -177,7 +177,7 @@ function sketch3(p) {
 
 new p5(sketch3);
 
-// line
+// 10 line
 function sketch4(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -195,7 +195,7 @@ function sketch4(p) {
 
 new p5(sketch4);
 
-// cirlce
+// 11 cirlce
 function sketch1(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -215,7 +215,7 @@ function sketch1(p) {
 
 new p5(sketch1);
 
-// square
+// 12 square
 function sketch2(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -236,7 +236,7 @@ function sketch2(p) {
 
 new p5(sketch2);
 
-// square
+// 13 square
 function sketch1(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -256,7 +256,7 @@ function sketch1(p) {
 
 new p5(sketch1);
 
-// square
+// 14 square
 function sketch2(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -278,7 +278,7 @@ function sketch2(p) {
 new p5(sketch2);
 
 
-// triangle
+// 15 triangle
 function sketch3(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
@@ -296,7 +296,7 @@ function sketch3(p) {
 
 new p5(sketch3);
 
-// line
+// 16 line
 function sketch4(p) {
   p.setup = function () {
     p.createCanvas(500, 500);
