@@ -31,7 +31,7 @@ function sketch2(p) {
     p.rectMode(p.CENTER);
     p.angleMode(p.DEGREES);
     p.background(255);
-    p.fill(250, 128, 114, 150);
+    p.fill(0, 255, 128, 150);
   };
 
   p.draw = function () {
